@@ -1,5 +1,24 @@
 # Changelog
 
+## [2025.12.0](https://github.com/jdx/mise/compare/v2025.11.11..v2025.12.0) - 2025-12-02
+
+### 🚀 Features
+
+- **(config)** add support for netrc by @RobotSupervisor in [#7164](https://github.com/jdx/mise/pull/7164)
+- **(tasks)** add `usage` args to Tera context in run scripts by @iamkroot in [#7041](https://github.com/jdx/mise/pull/7041)
+
+### 🐛 Bug Fixes
+
+- **(task)** retry shebang scripts on ETXTBUSY by @iamkroot in [#7162](https://github.com/jdx/mise/pull/7162)
+
+### 📦 Registry
+
+- remove duplicated ubi and github backends from gping by @risu729 in [#7144](https://github.com/jdx/mise/pull/7144)
+
+### New Contributors
+
+- @RobotSupervisor made their first contribution in [#7164](https://github.com/jdx/mise/pull/7164)
+
 ## [2025.11.11](https://github.com/jdx/mise/compare/v2025.11.10..v2025.11.11) - 2025-11-30
 
 ### 🚀 Features
